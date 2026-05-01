@@ -1,34 +1,34 @@
 
 import { Card } from '@/components/ui/card';
-import { Zap, Bot, Target, Code2 } from 'lucide-react';
+import { TrendingUp, Search, Code2, Palette, Briefcase } from 'lucide-react';
 
 const services = [
   {
-    title: 'Workflow Automation',
-    icon: Zap,
-    description: 'Connect your entire stack with intelligent event-driven pipelines.',
-    color: 'from-blue-500/20 to-indigo-500/20',
+    title: 'Full Stack Web Apps',
+    icon: Code2,
+    description: 'Mission-critical applications built for speed, security, and global scale.',
+    color: 'from-purple-500/20 to-indigo-500/20',
     className: 'md:col-span-2'
   },
   {
-    title: 'Task Bots',
-    icon: Bot,
-    description: 'Custom AI agents that handle repetitive manual data entry and processing.',
+    title: 'Digital Marketing',
+    icon: TrendingUp,
+    description: 'Data-driven growth strategies to dominate your market share.',
+    color: 'from-blue-500/20 to-cyan-500/20',
+    className: 'md:col-span-1'
+  },
+  {
+    title: 'Designing',
+    icon: Palette,
+    description: 'Human-centric UI/UX that transforms user interaction into brand loyalty.',
+    color: 'from-orange-500/20 to-pink-500/20',
+    className: 'md:col-span-1'
+  },
+  {
+    title: 'Odoo ERP',
+    icon: Briefcase,
+    description: 'Streamlining entire enterprise workflows into a single, unified ecosystem.',
     color: 'from-emerald-500/20 to-teal-500/20',
-    className: 'md:col-span-1'
-  },
-  {
-    title: 'Sales & Marketing',
-    icon: Target,
-    description: 'Automate lead qualification and personalized outreach at scale.',
-    color: 'from-purple-500/20 to-pink-500/20',
-    className: 'md:col-span-1'
-  },
-  {
-    title: 'Custom Projects',
-    icon: Code2,
-    description: 'Deep technical integration for enterprise-level legacy systems.',
-    color: 'from-orange-500/20 to-amber-500/20',
     className: 'md:col-span-2'
   }
 ];
@@ -37,8 +37,8 @@ export default function ServicesBento() {
   return (
     <section className="py-24 px-4 max-w-7xl mx-auto">
       <div className="text-center mb-16">
-        <h2 className="text-gradient text-4xl md:text-5xl mb-4">Our Services</h2>
-        <p className="text-white/60 max-w-xl mx-auto">Propel your business forward with specialized automation infrastructure designed for speed and reliability.</p>
+        <h2 className="text-gradient text-4xl md:text-5xl mb-4">Core Capabilities</h2>
+        <p className="text-white/60 max-w-xl mx-auto">Propel your business forward with specialized digital infrastructure designed for speed and reliability.</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -64,9 +64,8 @@ export default function ServicesBento() {
                 </div>
                 <div className="h-4 w-5/6 bg-white/5 rounded-full" />
               </div>
-              {/* Fake Dashboard Decorators */}
               <div className="absolute bottom-4 right-4 h-12 w-12 rounded-full border-2 border-dashed border-white/20 flex items-center justify-center">
-                <div className="h-6 w-6 rounded-full bg-blue-500/40 blur-sm" />
+                <div className="h-6 w-6 rounded-full bg-white/10 blur-sm" />
               </div>
             </div>
           </Card>
