@@ -5,26 +5,26 @@
 
 @layer base {
   :root {
-    --background: 226 94% 7%;
-    --foreground: 0 0% 100%;
-    --card: 226 94% 9%;
-    --card-foreground: 0 0% 100%;
-    --popover: 226 94% 7%;
-    --popover-foreground: 0 0% 100%;
-    --primary: 227 67% 18%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 231 86% 11%;
-    --secondary-foreground: 0 0% 100%;
-    --muted: 227 67% 15%;
-    --muted-foreground: 0 0% 70%;
-    --accent: 136 80% 6%;
-    --accent-foreground: 0 0% 100%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 0 0% 100% / 0.08;
-    --input: 0 0% 100% / 0.08;
-    --ring: 227 67% 40%;
-    --radius: 1rem;
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --radius: 0.75rem;
   }
 }
 
@@ -33,44 +33,47 @@
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground font-body antialiased selection:bg-primary selection:text-white;
-    background-color: #010a23;
+    @apply bg-[#000000] text-foreground font-body antialiased;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+      radial-gradient(at 50% 0%, hsla(225,39%,10%,1) 0, transparent 50%), 
+      radial-gradient(at 100% 0%, hsla(339,49%,10%,1) 0, transparent 50%);
   }
 }
 
 @layer components {
-  .glass {
-    @apply bg-white/[0.03] border border-white/[0.08] backdrop-blur-xl rounded-2xl;
+  .apple-glass {
+    @apply bg-white/[0.03] border border-white/[0.08] backdrop-blur-2xl shadow-[0_8px_32px_0_rgba(0,0,0,0.37)];
   }
   
   .glass-pill {
-    @apply bg-white/[0.05] border border-white/[0.1] backdrop-blur-2xl rounded-full;
+    @apply bg-white/[0.05] border border-white/[0.1] backdrop-blur-3xl rounded-full;
   }
 
   .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-neutral-400 font-headline tracking-tight;
+    @apply bg-clip-text text-transparent bg-gradient-to-b from-white to-white/60 font-headline tracking-tight;
   }
 
-  .glow-blue {
-    background: radial-gradient(circle at center, rgba(15, 27, 76, 0.15) 0%, transparent 70%);
+  .liquid-hover {
+    @apply relative overflow-hidden transition-all duration-500;
   }
 
-  .glow-green {
-    background: radial-gradient(circle at center, rgba(3, 27, 9, 0.15) 0%, transparent 70%);
+  .liquid-hover::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full transition-transform duration-1000 ease-in-out;
+  }
+
+  .liquid-hover:hover::before {
+    @apply translate-x-full;
   }
 }
 
-.code-block {
-  background: #0d1117;
-  border-radius: 0.5rem;
-  padding: 1rem;
-  font-family: 'monospace';
-  font-size: 0.875rem;
-  line-height: 1.5;
-  color: #c9d1d9;
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
 }
-
-.code-keyword { color: #ff7b72; }
-.code-func { color: #d2a8ff; }
-.code-string { color: #a5d6ff; }
-.code-comment { color: #8b949e; }
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full hover:bg-white/20 transition-colors;
+}
