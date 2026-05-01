@@ -1,0 +1,17 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Abstract technological grid and nodes representing connectivity and AI",
+      "imageUrl": "https://picsum.photos/seed/xtract-hero/1200/800",
+      "imageHint": "abstract technology network"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Professional business person avatar",
+      "imageUrl": "https://picsum.photos/seed/person1/100/100",
+      "imageHint": "professional person"
+    }
+  ]
+}
